@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f4ebdd">
+  <title>A Little Something About You ♡</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500;600&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <audio id="backgroundMusic" src="assets/music/about-you.mp3" preload="none" loop></audio>
+
+  <button class="music-player" id="musicToggle" aria-label="Putar musik">
+    <span class="music-icon">♫</span>
+    <span class="music-label"><strong>About You</strong><small>The 1975</small></span>
+    <span class="music-state" id="musicState">PLAY</span>
+  </button>
+
+  <div class="progress-track"><div class="progress-bar" id="progressBar"></div></div>
+
+  <!-- PAGE 1: GIFT OPENING -->
+  <section class="gift-screen" id="giftScreen">
+    <div class="gift-sparkle sparkle-one">✦</div>
+    <div class="gift-sparkle sparkle-two">✧</div>
+    <div class="gift-sparkle sparkle-three">♡</div>
+    <p class="eyebrow">A LITTLE SOMETHING FOR YOU</p>
+    <h1 class="gift-heading">Someone special<br>deserves a little surprise.</h1>
+    <div class="gift-wrap" id="giftWrap" aria-label="Kotak hadiah">
+      <div class="gift-shadow"></div>
+      <div class="gift-box">
+        <div class="box-front"></div>
+        <div class="box-ribbon vertical"></div>
+        <div class="box-ribbon horizontal"></div>
+      </div>
+      <div class="gift-lid">
+        <div class="lid-ribbon"></div>
+        <div class="bow"><span></span><span></span></div>
+      </div>
+    </div>
+    <p class="handwritten gift-note">A little gift for Ay ♡</p>
+    <button class="primary-button" id="openGift">Open your gift <span>↗</span></button>
+    <p class="tiny-note">made with a little extra thought</p>
+  </section>
+
+  <main id="mainContent" class="is-hidden">
+    <!-- PAGE 2: BIRTHDAY -->
+    <section class="page birthday-section" id="birthday">
+      <div class="section-kicker">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+      <div class="birthday-layout">
+        <div class="birthday-copy">
+          <span class="sticker sticker-star">✦ just for you</span>
+          <p class="handwritten hello-line">today is all about...</p>
+          <h2>Happy<br><em>Birthday,</em><br><span>Ay!</span></h2>
+          <p class="birthday-message">Another year of being you, and another reason to celebrate your existence.</p>
+          <p class="small-message">I hope this little corner of the internet brings a smile to your face. You deserve all the lovely things life has to offer.</p>
+          <a class="text-link" href="#moments">Let's explore <span>↓</span></a>
+        </div>
+        <div class="birthday-photo photo-frame tilt-right">
+          <img src="assets/images/ais-01.jpg" alt="Foto Ais" onerror="this.parentElement.classList.add('image-missing')">
+          <span class="photo-tape"></span>
+          <span class="photo-caption handwritten">the birthday girl ♡</span>
+          <span class="photo-doodle">✿</span>
+        </div>
+      </div>
+      <span class="floating-doodle doodle-one">♡</span>
+      <span class="floating-doodle doodle-two">✧</span>
+    </section>
+
+    <!-- PAGE 3: PHOTO GALLERY -->
+    <section class="page moments-section" id="moments">
+      <div class="section-heading">
+        <p class="eyebrow">A FEW PICTURES, A LOT OF LITTLE THOUGHTS</p>
+        <h2>Little <em>Moments</em></h2>
+        <p>Some little moments worth keeping.</p>
+      </div>
+      <div class="photo-gallery">
+        <button class="gallery-photo gallery-one" data-full="assets/images/ais-01.jpg"><img src="assets/images/ais-01.jpg" alt="Ais, photo 1"><span class="handwritten">just you being you</span></button>
+        <button class="gallery-photo gallery-two" data-full="assets/images/ais-02.jpg"><img src="assets/images/ais-02.jpg" alt="Ais, photo 2"><span class="handwritten">a lovely little moment</span></button>
+        <button class="gallery-photo gallery-three" data-full="assets/images/ais-03.jpg"><img src="assets/images/ais-03.jpg" alt="Ais, photo 3"><span class="handwritten">one to remember ♡</span></button>
+        <button class="gallery-photo gallery-four" data-full="assets/images/ais-04.jpg"><img src="assets/images/ais-04.jpg" alt="Ais, photo 4"><span class="handwritten">a little sunshine</span></button>
+      </div>
+      <p class="gallery-footnote handwritten">more memories can be added here later ✿</p>
+    </section>
+
+    <!-- PAGE 4: APPRECIATION CARDS -->
+    <section class="page appreciate-section" id="appreciate">
+      <div class="section-heading">
+        <p class="eyebrow">LITTLE THINGS I NOTICE</p>
+        <h2>Things I <em>Appreciate</em></h2>
+        <p>There are little things about you...</p>
+      </div>
+      <div class="note-grid">
+
+  <button class="note-card note-pink" aria-expanded="false">
+    <span class="note-number">01</span>
+    <img class="note-photo" src="assets/images/together/together-01.webp" alt="">
+    <strong>Your presence.</strong>
+    <span class="note-hint">tap to unfold ↗</span>
+    <span class="note-reveal">You somehow make ordinary days feel a little less ordinary.</span>
+  </button>
+
+  <button class="note-card note-beige" aria-expanded="false">
+    <span class="note-number">02</span>
+    <img class="note-photo" src="assets/images/together/together-02.webp" alt="">
+    <strong>Your little habits.</strong>
+    <span class="note-hint">tap to unfold ↗</span>
+    <span class="note-reveal">There are little things you do that I probably notice more than you think.</span>
+  </button>
+
+  <button class="note-card note-cream" aria-expanded="false">
+    <span class="note-number">03</span>
+    <img class="note-photo" src="assets/images/together/together-03.webp" alt="">
+    <strong>Your smile.</strong>
+    <span class="note-hint">tap to unfold ↗</span>
+    <span class="note-reveal">Sometimes, you're the reason behind a smile you don't even know about.</span>
+  </button>
+
+  <button class="note-card note-brown" aria-expanded="false">
+    <span class="note-number">04</span>
+    <img class="note-photo" src="assets/images/together/together-04.webp" alt="">
+    <strong>Simply you.</strong>
+    <span class="note-hint">tap to unfold ↗</span>
+    <span class="note-reveal">I hope you never feel the need to be someone else just to be appreciated.</span>
+  </button>
+
+</div>
+    </section>
+
+    <!-- PAGE 5: LETTER -->
+    <section class="page letter-section" id="letter">
+      <div class="section-heading">
+        <p class="eyebrow">SOMETHING I'VE BEEN WANTING TO TELL YOU</p>
+        <h2>A Little <em>Letter</em></h2>
+        <p>A few words, from me to you.</p>
+      </div>
+      <div class="letter-stage">
+        <div class="envelope" id="envelope">
+          <div class="envelope-back"></div><div class="envelope-flap"></div>
+          <div class="envelope-front"></div><div class="envelope-seal">♡</div>
+          <div class="envelope-label handwritten">A letter for Ay</div>
+        </div>
+        <button class="secondary-button" id="openLetter">Open my letter</button>
+        <article class="letter-paper" id="letterPaper" aria-live="polite">
+          <p class="letter-date handwritten">a little note, just for you</p>
+          <div id="letterText" class="letter-text"></div>
+          <button class="text-button" id="showFullLetter">Show the whole letter</button>
+        </article>
+      </div>
+    </section>
+
+    <!-- PAGE 6: INVITATION -->
+    <section class="page invitation-section" id="invitation">
+      <div class="section-heading">
+        <p class="eyebrow">BEFORE YOU GO, ONE MORE LITTLE THING...</p>
+        <h2>A Little <em>Invitation</em></h2>
+      </div>
+      <div class="invitation-card">
+        <div class="postmark">SPECIAL<br>DELIVERY<br>♡</div>
+        <p class="handwritten invitation-script">Dear Ay,</p>
+        <h3>Would you like to spend<br>a little time together?</h3>
+        <p>Ngomong-ngomong, di hari spesial kamu ini, sebenarnya ada satu hal lagi yang ingin aku sampaikan.</p>
+        <p>Aku mau mengajak kamu pergi sebentar. Kalau kamu belum punya rencana dan berkenan, bagaimana kalau kita jalan bareng?</p>
+        <p>Aku cuma ingin menghabiskan sedikit waktu bersama kamu, ngobrol lebih banyak, dan membuat hari ulang tahunmu menjadi sedikit lebih berkesan.</p>
+        <p>Anggap saja ini salah satu cara sederhana dariku untuk ikut merayakan hari spesialmu. Nggak perlu sesuatu yang mewah, aku hanya berharap kita bisa menikmati waktu bersama.</p>
+        <p>Tapi tentu saja, kalau kamu bersedia dan memang punya waktu, yaa.</p>
+        <div class="invitation-signoff handwritten">from me, with a little hope ♡</div>
+        <div class="invitation-actions">
+          <button class="choice-button" data-response="Yay! Semoga kita bisa menemukan waktu yang cocok. 🤍">I'd love to!</button>
+          <button class="choice-button choice-quiet" data-response="Of course, no worries. Semoga kita bisa jalan di lain waktu! 🤍">Maybe another time</button>
+        </div>
+        <p class="response-message" id="responseMessage" aria-live="polite"></p>
+        <p class="invitation-footnote">No pressure, just a little invitation from me to you.</p>
+      </div>
+    </section>
+
+    <!-- PAGE 7: CLOSING -->
+    <section class="page closing-section" id="closing">
+      <span class="closing-flower">✿</span>
+      <p class="eyebrow">A LITTLE NOTE BEFORE YOU GO</p>
+      <h2>I'm glad<br><em>our paths crossed.</em></h2>
+      <div class="closing-divider">✧ ♡ ✧</div>
+      <h3>Happy Birthday, Ais!</h3>
+      <p>Semoga selalu ada banyak alasan untuk tersenyum, banyak hal baik yang datang, dan keberkahan yang menyertai setiap langkahmu.</p>
+      <p class="handwritten closing-signature">With warmth, always. ♡</p>
+      <button class="primary-button" id="backToTop">Back to the beginning ↑</button>
+      <p class="tiny-note">made especially for you · 2026</p>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="closeLightbox" aria-label="Tutup foto">×</button>
+    <img id="lightboxImage" src="" alt="Foto ukuran besar">
+  </div>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
